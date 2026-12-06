@@ -13,6 +13,9 @@ My personal portfolio, designed and built from scratch with custom code and 3D /
 - Projects: Sanikel DGC, Datlji, Frippe.TN, House of Clay, Building Manager, Smart Health
 - Experience at Talan Tunisie, certifications (Microsoft AI-900, DP-900, SC-900) and tech stack
 - Animated "404" hero intro and interactive 3D scenes
+- 3D carousel of the latest work and a bookshelf of featured projects
+- "Choose your player" services section
+- Step-by-step process (Brief, Design, Build, Test, Launch)
 - Project brief builder ("Start a mission")
 - English and French
 
@@ -22,9 +25,18 @@ My personal portfolio, designed and built from scratch with custom code and 3D /
 
 ## Screenshots
 
+**Hero: animated 404 intro**
+![Hero](screenshots/01-hero.jpg)
+
 | | |
 |---|---|
-| ![](screenshots/hero.jpg) | ![](screenshots/contact.jpg) |
+| ![Intro](screenshots/02-intro.jpg) | ![About](screenshots/03-about.jpg) |
+| ![Latest work: House of Clay](screenshots/04-latest-work.jpg) | ![Featured projects](screenshots/05-featured-projects.jpg) |
+| ![Mobile: Smart Health](screenshots/06-mobile-smart-health.jpg) | ![Tech stack](screenshots/07-tech-stack.jpg) |
+| ![Process](screenshots/08-process.jpg) | ![Services](screenshots/09-services.jpg) |
+
+**Contact: hire me on Upwork**
+![Contact](screenshots/10-contact.jpg)
 
 ## Contact
 
